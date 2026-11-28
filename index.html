@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WanderNest - Smart Travel Planner</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">
+                Wander<span>Nest.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#destinations">Destinations</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#planner">Plan Your Trip</a>
+                    </li>
+                </ul>
+
+                <a href="#planner" class="btn btn-success">
+                    Start Planning
+                </a>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container text-center">
+
+            <p class="hero-label">EXPLORE THE WORLD WITH WANDERNEST</p>
+
+            <h1>
+                Your Journey,<br>
+                Your <span>Adventure.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover beautiful destinations and create
+                unforgettable travel experiences with your
+                personal smart travel planner.
+            </p>
+
+            <a href="#planner" class="btn btn-success btn-lg mt-3">
+                Plan My Trip
+            </a>
+
+        </div>
+    </section>
+    <div class="destination-search">
+    <input
+        type="text"
+        id="destinationSearch"
+        class="form-control"
+        placeholder="Search destinations..."
+    >
+
+    <select id="styleFilter" class="form-select mt-3">
+        <option value="all">All Travel Styles</option>
+        <option value="adventure">Adventure</option>
+        <option value="relaxation">Relaxation</option>
+        <option value="culture">Culture</option>
+        <option value="nature">Nature</option>
+    </select>
+</div>
+
+    
+
+<!-- Destination Section -->
+<section class="container py-5" id="destinations">
+
+    <div class="text-center mb-5">
+        <p class="section-label">DISCOVER PLACES</p>
+        <h2>Explore Popular Destinations</h2>
+        <p>Find your next unforgettable travel experience.</p>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Paris -->
+        <div class="col-md-4">
+            <div class="card destination-card" data-style="culture">
+
+                <div class="destination-image">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800"
+                         alt="Eiffel Tower in Paris">
+                    <span class="destination-badge">Culture</span>
+                </div>
+
+                <div class="card-body">
+                    <h5>Paris, France</h5>
+                    <p class="rating">⭐ 4.9/5</p>
+                    <p>Discover iconic landmarks, beautiful streets and French cuisine.</p>
+
+                    <button class="btn btn-success plan-destination"
+                            data-destination="Paris">
+                        Plan a Trip →
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Bali -->
+        <div class="col-md-4">
+            <div class="card destination-card" data-style="relaxation">
+
+                <div class="destination-image">
+                    <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=800"
+                         alt="Beautiful tropical Bali">
+                    <span class="destination-badge">Relaxation</span>
+                </div>
+
+                <div class="card-body">
+                    <h5>Bali, Indonesia</h5>
+                    <p class="rating">⭐ 4.8/5</p>
+                    <p>Enjoy tropical beaches, peaceful temples and stunning sunsets.</p>
+
+                    <button class="btn btn-success plan-destination"
+                            data-destination="Bali">
+                        Plan a Trip →
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Kyoto -->
+        <div class="col-md-4">
+            <div class="card destination-card" data-style="culture">
+
+                <div class="destination-image">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800"
+                         alt="Traditional streets in Kyoto">
+                    <span class="destination-badge">Culture</span>
+                </div>
+
+                <div class="card-body">
+                    <h5>Kyoto, Japan</h5>
+                    <p class="rating">⭐ 4.9/5</p>
+                    <p>Experience traditional Japanese architecture and gardens.</p>
+
+                    <button class="btn btn-success plan-destination"
+                            data-destination="Kyoto">
+                        Plan a Trip →
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    
+<!-- Smart Trip Planner -->
+<section class="planner-section py-5" id="planner">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <p class="section-label">YOUR NEXT ADVENTURE</p>
+            <h2>Plan Your Perfect Trip</h2>
+            <p>Tell us your travel preferences and let's plan your journey.</p>
+        </div>
+
+        <div class="planner-card mx-auto">
+
+            <form id="tripForm">
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+                        <label class="form-label">Destination</label>
+                        <input type="text" id="destination"
+                            class="form-control"
+                            placeholder="e.g. Bali, Paris, Tokyo" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Number of Travelers</label>
+                        <input type="number" id="travelers"
+                            class="form-control"
+                            min="1" max="20" value="1" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Start Date</label>
+                        <input type="date" id="startDate"
+                            class="form-control" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">End Date</label>
+                        <input type="date" id="endDate"
+                            class="form-control" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Total Budget (₹)</label>
+                        <input type="number" id="budget"
+                            class="form-control"
+                            placeholder="e.g. 30000" min="1" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Travel Style</label>
+                        <select id="travelStyle" class="form-select" required>
+                            <option value="">Choose your style</option>
+                            <option value="all" selected>All Travel Styles</option>
+                            <option value="Adventure">Adventure</option>
+                            <option value="Relaxation">Relaxation</option>
+                            <option value="Culture">Culture</option>
+                            <option value="Nature">Nature</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-4">
+                    <button type="submit" class="btn btn-success btn-lg">
+                        Generate My Trip
+                    </button>
+                </div>
+
+            </form>
+
+            <div id="tripResult" class="mt-4"></div>
+            <div class="weather-section mt-4">
+    <h3>🌤️ Destination Weather</h3>
+
+    <p>Check the current weather before planning your journey.</p>
+
+    <button type="button" id="weatherBtn" class="btn btn-success">
+        Check Destination Weather
+    </button>
+
+    <div id="weatherResult" class="mt-3"></div>
+</div>
+            <div id="savedTripsSection" class="mt-4">
+    <h3>❤️ My Saved Trips</h3>
+    <div id="savedTrips"></div>
+</div>
+
+        </div>
+    </div>
+</section>
+<script src="script.js"></script>
+
+<!-- WanderNest Footer -->
+<footer class="wander-footer">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <h3>WanderNest.</h3>
+                <p>
+                    Discover beautiful destinations and create
+                    unforgettable travel experiences with WanderNest.
+                </p>
+            </div>
+
+            <div class="col-md-4">
+                <h5>Quick Links</h5>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#tripForm">Plan Your Trip</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h5>Explore</h5>
+                <ul>
+                    <li><a href="#destinations">Popular Places</a></li>
+                    <li><a href="#tripForm">Travel Planner</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="text-center">
+            <p class="mb-0">
+                © 2026 WanderNest. All Rights Reserved.
+            </p>
+            <small>Made with ❤️ for travel lovers.</small>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
